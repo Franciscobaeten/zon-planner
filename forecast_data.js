@@ -1,14 +1,14 @@
 // Automatisch gegenereerd door forecast_ophalen.py — niet handmatig aanpassen
 const FORECAST = {
-  "updated": "2026-12-17 11:21",
+  "updated": "2026-12-18 10:53",
   "days": [
     {
-      "naam": "Vandaag (2026-12-17)",
-      "datum": "2026-12-17",
-      "wattpiek": 253,
+      "naam": "Vandaag (2026-12-18)",
+      "datum": "2026-12-18",
+      "wattpiek": 257,
       "kwh": 1.3,
       "labels": [
-        "08:43",
+        "08:44",
         "09:00",
         "10:00",
         "11:00",
@@ -17,26 +17,26 @@ const FORECAST = {
         "14:00",
         "15:00",
         "16:00",
-        "16:38"
+        "16:39"
       ],
       "watts": [
         0,
-        54,
-        137,
-        207,
-        253,
-        250,
-        208,
-        146,
-        50,
+        53,
+        134,
+        199,
+        236,
+        257,
+        248,
+        161,
+        62,
         0
       ]
     },
     {
-      "naam": "Morgen (2026-12-18)",
-      "datum": "2026-12-18",
-      "wattpiek": 226,
-      "kwh": 1.2,
+      "naam": "Morgen (2026-12-19)",
+      "datum": "2026-12-19",
+      "wattpiek": 262,
+      "kwh": 1.3,
       "labels": [
         "08:44",
         "09:00",
@@ -54,11 +54,11 @@ const FORECAST = {
         53,
         134,
         196,
-        226,
-        223,
-        188,
-        122,
-        63,
+        240,
+        262,
+        221,
+        142,
+        75,
         0
       ]
     }
